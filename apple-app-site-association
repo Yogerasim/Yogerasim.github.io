@@ -1,0 +1,19 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "8MHZG6UQNG.Gerasim.StreamGlasses"
+        ],
+        "components": [
+          {
+            "/": "/auth"
+          },
+          {
+            "/": "/auth/*"
+          }
+        ]
+      }
+    ]
+  }
+}
